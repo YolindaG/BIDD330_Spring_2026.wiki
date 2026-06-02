@@ -1,0 +1,11 @@
+**Module 07 Reflection: Data Tools and Technologies**
+Throughout this course, I gained hands-on experience working with a wide range of data tools and technologies, including Power BI, Tableau, Python, and PowerShell. Each tool contributed to a deeper understanding of how data is collected, transformed, analyzed, and presented to support decision-making.
+One of the most impactful tools was Power BI, which helped me understand how to turn raw data into meaningful insights through interactive dashboards. I learned how to create reports using visuals such as charts, scorecards, and maps, and how to enhance user experience through features like drill-through functionality and bookmarks. This process highlighted the importance of not just analyzing data, but presenting it in a way that is accessible and actionable for stakeholders.
+
+In addition to Power BI, I explored Tableau, which provided another perspective on data visualization. While similar in purpose, Tableau emphasized rapid visual exploration and helped me see how different tools can achieve similar goals with slightly different approaches. Comparing Tableau and Power BI allowed me to better understand their strengths.
+Working with Python introduced me to the programming side of data analysis. I learned how Python can be used for data manipulation, automation, and analysis, making it a powerful tool for handling more complex datasets. This experience showed the importance of having coding skills alongside visualization tools.
+
+PowerShell provided insight into automation and scripting. Although different from traditional analytics tools, it demonstrated how automation can streamline repetitive tasks and improve efficiency in data workflows.
+Overall, this course showed how these tools are interconnected. Business Intelligence tools focus on reporting and visualization, while programming and scripting tools support data preparation and automation. Together, they form a complete data workflow from raw data to actionable insights.
+The most important takeaway from this course is that being a successful data professional requires a combination of technical skills, analytical thinking, and the ability to communicate insights effectively. While tools may change over time, these foundational skills will remain essential.
+
